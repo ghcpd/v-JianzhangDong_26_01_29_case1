@@ -1,68 +1,87 @@
-# Case After - Updated Edge Browser Version
+# Case After - Updated Edge Browser Data with Metadata
 
-## Fix Applied
-Updated Edge browser versions in browsers.json to current versions (114.0, 115.0).
+## ✅ What Changed
+- **Modern Edge versions**: All Edge user agents are **>= 114** (including 120/128/130/131 builds across Windows, macOS, Android, iOS).
+- **Richer data schema**: `browsers.json` now includes metadata fields such as `version`, `major`, `os`, `device_type`, `channel`, `usage_pct`, `last_seen`, etc.
+- **Backward compatibility**: `FakeUserAgent` still accepts the legacy list-of-strings format but normalizes entries into a consistent metadata-rich structure.
+- **Filtering support**: Use `_get_browser_list(..., min_version=..., channel=..., device_type=...)` or `get_random(...)` to filter user agents.
 
-## Project Structure
+## 📁 Project Structure (case_after)
 ```
 case_after/
 ├── src/
 │   └── fake_useragent/
-│       ├── __init__.py           # Package initialization
-│       ├── fake.py               # FakeUserAgent class (updated to handle JSONL)
+│       ├── __init__.py              # Package initialization
+│       ├── fake.py                  # Updated FakeUserAgent with filtering & schema normalization
 │       └── data/
 │           ├── __init__.py
-│           └── browsers.json     # Browser data (UPDATED Edge versions)
-├── test_edge_version.py          # Test script to verify the fix
-├── run_test.bat                  # Windows batch file to run test
+│           └── browsers.json        # Updated Edge data with metadata
+├── test_edge_version.py             # Validation script for updated schema
+├── auto_test_generated.py           # Automated verification & logging to logs/test_run.log
+├── run_test.bat                     # Windows batch file to run test_edge_version.py
 └── README.md
 ```
 
-## Files Changed
-1. `src/fake_useragent/data/browsers.json` - Updated data with current Edge versions
-2. `src/fake_useragent/fake.py` - Updated `_load_data()` method to parse JSONL format
+## 🗂️ New `browsers.json` Schema (excerpt)
+```json
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-01-29T00:00:00Z",
+  "browsers": {
+    "edge": [
+      {
+        "ua": "Mozilla/5.0 ... Edg/130.0.2849.80",
+        "version": "130.0.2849.80",
+        "major": 130,
+        "channel": "stable",
+        "os": "Windows",
+        "device_type": "desktop",
+        "usage_pct": 28.4,
+        "last_seen": "2025-12-15"
+      },
+      { "ua": "... Edg/114.0.1823.51", "version": "114.0.1823.51", ... }
+    ],
+    "edge_android": [ { "ua": "... EdgA/130.0.2849.70", ... } ],
+    "edge_ios": [ { "ua": "... EdgiOS/130.2849.52", ... } ],
+    "edge_mac": [ { "ua": "... Edg/120.0.2210.61", ... } ]
+  }
+}
+```
 
-## New State
-- Edge versions: 114.0, 115.0 (current as of 2023)
-- Data format: Changed to structured JSON Lines format with metadata including:
-  - `percent`: Usage percentage
-  - `useragent`: User agent string
-  - `system`: System description
-  - `browser`: Browser name
-  - `version`: Browser version number
-  - `os`: Operating system
+## 🧠 FakeUserAgent Highlights
+- Automatically normalizes legacy data (list of strings) into metadata-rich entries.
+- Filtering options via `_get_browser_list`:
+  - `min_version`, `max_version`, `major`
+  - `os`, `os_contains`, `device_type`, `channel`, `min_usage_pct`
+- `get_random(browser, **filters)` helper returns a filtered random UA string.
+- Attribute access (`ua.edge`, `ua.edge_ios`, etc.) returns a random UA string for that key.
 
-## Changes Summary
-1. Updated Edge browser versions from 18.x to 114.0/115.0
-2. Changed data format from simple array to structured objects with usage statistics
-3. Added metadata fields for better categorization and analysis
-4. Updated code to handle new JSONL format
+## ▶️ How to Run Tests
 
-## How to Run the Test
-
-### On Windows:
+### Quick validation (Windows)
 ```cmd
 cd case_after
 run_test.bat
 ```
 
-### On macOS/Linux:
+### Cross-platform
 ```bash
 cd case_after
 python test_edge_version.py
 ```
 
-### Expected Output:
-The test will show that Edge versions have been updated to 114.0 and 115.0, and now includes structured metadata.
-
-## Example Entry
-```json
-{
-  "percent": 1.4,
-  "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.1823.67",
-  "system": "Edge 114.0 Win10",
-  "browser": "edge",
-  "version": 114.0,
-  "os": "win10"
-}
+### Automated verification & logging
+```bash
+cd case_after
+python auto_test_generated.py
 ```
+This writes results to `logs/test_run.log` (creating `logs/` if missing) with a clear **PASS/FAIL** summary.
+
+## 🔍 Expectations
+- All Edge versions in data should be **>= 114**.
+- Each entry has meaningful metadata fields (`ua`, `version`, `os`, `device_type`, `usage_pct`, `last_seen`, etc.).
+- Filtering should work as demonstrated in `test_edge_version.py` and validated by `auto_test_generated.py`.
+
+## 🧩 Compatibility Notes
+- Legacy consumers can still call `_get_browser_list("edge", as_strings=True)` to get UA strings.
+- `__getattr__` continues to serve random UA strings for any browser key present.

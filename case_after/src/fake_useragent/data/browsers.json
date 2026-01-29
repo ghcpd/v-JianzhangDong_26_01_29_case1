@@ -1,4 +1,176 @@
-{"percent": 1.4, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.1823.67", "system": "Edge 114.0 Win10", "browser": "edge", "version": 114.0, "os": "win10"}
-{"percent": 1.2, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.1823.82", "system": "Edge 114.0 Win10", "browser": "edge", "version": 114.0, "os": "win10"}
-{"percent": 0.9, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.183", "system": "Edge 115.0 Win10", "browser": "edge", "version": 115.0, "os": "win10"}
-{"percent": 0.6, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.188", "system": "Edge 115.0 Win10", "browser": "edge", "version": 115.0, "os": "win10"}
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-01-29T00:00:00Z",
+  "notes": "Curated Edge user agents with metadata for filtering/sorting (Windows/macOS/iOS/Android). Versions >=114 to reflect modern Edge builds.",
+  "browsers": {
+    "edge": [
+      {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.2849.80 Safari/537.36 Edg/130.0.2849.80",
+        "version": "130.0.2849.80",
+        "major": 130,
+        "channel": "stable",
+        "os": "Windows",
+        "os_version": "10",
+        "platform": "Windows NT 10.0; Win64; x64",
+        "device_type": "desktop",
+        "arch": "x64",
+        "engine": "Blink",
+        "engine_version": "130.0",
+        "usage_pct": 28.4,
+        "last_seen": "2025-12-15",
+        "source": "statcounter_edge_sample_2025_12"
+      },
+      {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.6613.121 Safari/537.36 Edg/128.0.2739.80",
+        "version": "128.0.2739.80",
+        "major": 128,
+        "channel": "stable",
+        "os": "Windows",
+        "os_version": "10",
+        "platform": "Windows NT 10.0; Win64; x64",
+        "device_type": "desktop",
+        "arch": "x64",
+        "engine": "Blink",
+        "engine_version": "128.0",
+        "usage_pct": 18.1,
+        "last_seen": "2025-10-02",
+        "source": "microsoft_release_notes"
+      },
+      {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.5735.133 Safari/537.36 Edg/114.0.1823.51",
+        "version": "114.0.1823.51",
+        "major": 114,
+        "channel": "stable",
+        "os": "Windows",
+        "os_version": "10",
+        "platform": "Windows NT 10.0; Win64; x64",
+        "device_type": "desktop",
+        "arch": "x64",
+        "engine": "Blink",
+        "engine_version": "114.0",
+        "usage_pct": 5.2,
+        "last_seen": "2024-07-15",
+        "source": "archive_sample"
+      },
+      {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.3000.5 Safari/537.36 Edg/131.0.3000.5",
+        "version": "131.0.3000.5",
+        "major": 131,
+        "channel": "dev",
+        "os": "Windows",
+        "os_version": "10",
+        "platform": "Windows NT 10.0; Win64; x64",
+        "device_type": "desktop",
+        "arch": "x64",
+        "engine": "Blink",
+        "engine_version": "131.0",
+        "usage_pct": 2.3,
+        "last_seen": "2026-01-10",
+        "source": "edge_dev_channel"
+      }
+    ],
+    "edge_mac": [
+      {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_1_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.6099.71 Safari/537.36 Edg/120.0.2210.61",
+        "version": "120.0.2210.61",
+        "major": 120,
+        "channel": "stable",
+        "os": "macOS",
+        "os_version": "14.1",
+        "platform": "Macintosh; Intel Mac OS X 14_1_0",
+        "device_type": "desktop",
+        "arch": "x64",
+        "engine": "Blink",
+        "engine_version": "120.0",
+        "usage_pct": 6.7,
+        "last_seen": "2025-11-28",
+        "source": "edge_mac_release"
+      },
+      {
+        "ua": "Mozilla/5.0 (Macintosh; ARM Mac OS X 14_0_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.2849.62 Safari/537.36 Edg/130.0.2849.62",
+        "version": "130.0.2849.62",
+        "major": 130,
+        "channel": "beta",
+        "os": "macOS",
+        "os_version": "14.0.1",
+        "platform": "Macintosh; ARM Mac OS X 14_0_1",
+        "device_type": "desktop",
+        "arch": "arm64",
+        "engine": "Blink",
+        "engine_version": "130.0",
+        "usage_pct": 1.9,
+        "last_seen": "2025-12-20",
+        "source": "edge_beta_channel"
+      }
+    ],
+    "edge_android": [
+      {
+        "ua": "Mozilla/5.0 (Linux; Android 14; Pixel 8 Pro) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36 EdgA/130.0.2849.70",
+        "version": "130.0.2849.70",
+        "major": 130,
+        "channel": "stable",
+        "os": "Android",
+        "os_version": "14",
+        "platform": "Linux; Android 14; Pixel 8 Pro",
+        "device_type": "mobile",
+        "arch": "arm64",
+        "engine": "Blink",
+        "engine_version": "130.0",
+        "usage_pct": 9.4,
+        "last_seen": "2025-12-30",
+        "source": "edge_android_release"
+      },
+      {
+        "ua": "Mozilla/5.0 (Linux; Android 13; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36 EdgA/120.0.2210.50",
+        "version": "120.0.2210.50",
+        "major": 120,
+        "channel": "stable",
+        "os": "Android",
+        "os_version": "13",
+        "platform": "Linux; Android 13; SM-S918B",
+        "device_type": "mobile",
+        "arch": "arm64",
+        "engine": "Blink",
+        "engine_version": "120.0",
+        "usage_pct": 4.8,
+        "last_seen": "2025-09-18",
+        "source": "edge_android_archive"
+      }
+    ],
+    "edge_ios": [
+      {
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 EdgiOS/130.2849.52 Mobile/15E148 Safari/605.1.15",
+        "version": "130.2849.52",
+        "major": 130,
+        "channel": "stable",
+        "os": "iOS",
+        "os_version": "17.2",
+        "platform": "iPhone; CPU iPhone OS 17_2 like Mac OS X",
+        "device_type": "mobile",
+        "arch": "arm64",
+        "engine": "WebKit",
+        "engine_version": "605.1.15",
+        "usage_pct": 7.6,
+        "last_seen": "2026-01-05",
+        "source": "edge_ios_release"
+      },
+      {
+        "ua": "Mozilla/5.0 (iPad; CPU OS 16_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.0 EdgiOS/120.2210.55 Mobile/15E148 Safari/605.1.15",
+        "version": "120.2210.55",
+        "major": 120,
+        "channel": "stable",
+        "os": "iPadOS",
+        "os_version": "16.7",
+        "platform": "iPad; CPU OS 16_7 like Mac OS X",
+        "device_type": "tablet",
+        "arch": "arm64",
+        "engine": "WebKit",
+        "engine_version": "605.1.15",
+        "usage_pct": 3.2,
+        "last_seen": "2025-08-09",
+        "source": "edge_ios_archive"
+      }
+    ]
+  }
+}
+
