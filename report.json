@@ -1,0 +1,21 @@
+{
+  "summary": {
+    "total_vulnerabilities": 1,
+    "critical": 1,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "file": "src\\fake_useragent\\data\\browsers.json",
+      "line_numbers": [
+        0
+      ],
+      "original": "No Edge data found",
+      "updated": "N/A",
+      "fix_explanation": "No Edge browser user agents found in browsers.json"
+    }
+  ]
+}
