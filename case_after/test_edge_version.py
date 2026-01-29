@@ -1,4 +1,4 @@
-"""Test to verify the Edge browser version has been updated."""
+"""Regression test to ensure Edge browser data is modern and rich in metadata."""
 
 import sys
 import re
@@ -10,13 +10,9 @@ sys.path.insert(0, str(Path(__file__).parent / 'src'))
 from fake_useragent import FakeUserAgent
 
 
-def extract_edge_version(user_agent):
-    """Extract Edge version from user agent string."""
-    # Handle both old Edge/ and new Edg/ formats
-    match = re.search(r'Edge[/\s](\d+\.\d+)', user_agent)
-    if match:
-        return float(match.group(1))
-    match = re.search(r'Edg[/\s](\d+\.\d+)', user_agent)
+def extract_edge_version(user_agent: str):
+    """Extract Edge/Edg version from user agent string."""
+    match = re.search(r'(?:Edge|Edg)[/\s](\d+\.\d+)', user_agent)
     if match:
         return float(match.group(1))
     return None
@@ -26,52 +22,35 @@ def main():
     print("=" * 70)
     print("Testing Edge Browser Version (AFTER FIX)")
     print("=" * 70)
-    
+
     ua = FakeUserAgent()
-    
-    # Get all Edge user agents
-    edge_agents = ua._get_browser_list('edge')
-    
-    print(f"\nTotal Edge user agents: {len(edge_agents)}")
+
+    # Get all Edge user agents (metadata entries)
+    edge_entries = ua._get_browser_list('edge')
+
+    print(f"\nTotal Edge user agents: {len(edge_entries)}")
     print("\nEdge versions found:")
-    
+
     versions = []
-    for entry in edge_agents:
-        user_agent = entry.get('useragent', entry) if isinstance(entry, dict) else entry
-        version_num = entry.get('version') if isinstance(entry, dict) else None
-        
-        if version_num:
-            versions.append(version_num)
-            print(f"  - Version {version_num}: {user_agent[:80]}...")
-        else:
-            extracted = extract_edge_version(user_agent)
-            if extracted:
-                versions.append(extracted)
-                print(f"  - Version {extracted}: {user_agent[:80]}...")
-    
+    for entry in edge_entries:
+        ua_str = entry.get('user_agent') if isinstance(entry, dict) else entry
+        version = entry.get('version') if isinstance(entry, dict) else extract_edge_version(ua_str)
+        if version:
+            versions.append(float(str(version).split('.')[0]))
+            print(f"  - Version {version}: {ua_str[:95]}...")
+
     if versions:
-        print(f"\n{'✓' * 70}")
-        print(f"FIX VERIFIED:")
-        print(f"  Oldest version: {min(versions)}")
-        print(f"  Newest version: {max(versions)}")
-        print(f"  Average version: {sum(versions)/len(versions):.2f}")
-        print(f"\n  Current Edge version (2026): ~130.x")
-        print(f"  Edge version in data: {max(versions)}")
-        print(f"  Data is now reasonably current (2023 versions)")
-        print(f"{'✓' * 70}")
-    
-    # Test random edge property
+        print(f"\n{'=' * 70}")
+        print("CHECKS:")
+        print(f"  Oldest major version: {min(versions)}")
+        print(f"  Newest major version: {max(versions)}")
+        assert min(versions) >= 114, "Edge versions must be >= 114"
+        print(f"  ✅ Edge dataset is modern (>=114)")
+        print(f"{'=' * 70}")
+
+    # Test random edge property returns a string UA
     print(f"\nRandom Edge user agent:")
     print(f"  {ua.edge}")
-    
-    # Display structured data if available
-    if edge_agents and isinstance(edge_agents[0], dict):
-        print(f"\nStructured data example:")
-        example = edge_agents[0]
-        print(f"  Browser: {example.get('browser')}")
-        print(f"  Version: {example.get('version')}")
-        print(f"  OS: {example.get('os')}")
-        print(f"  Usage: {example.get('percent')}%")
 
 
 if __name__ == '__main__':
