@@ -1,0 +1,4 @@
+RESULT: PASS
+PASS: Edge metadata entries are structured with required fields
+PASS: Edge versions are 114+ in metadata and UA strings
+PASS: FakeUserAgent remains compatible with metadata schema
