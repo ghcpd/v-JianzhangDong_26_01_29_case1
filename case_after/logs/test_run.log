@@ -1,0 +1,1 @@
+PASS - All entries are dicts with required metadata; Edge versions OK (min=130); ua.edge returns modern Edge UA string; ua.random with min_version works; ua.random(include_metadata=True) returns metadata entry; ua.list(include_metadata=True) works

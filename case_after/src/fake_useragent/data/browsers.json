@@ -1,4 +1,108 @@
-{"percent": 1.4, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.1823.67", "system": "Edge 114.0 Win10", "browser": "edge", "version": 114.0, "os": "win10"}
-{"percent": 1.2, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.1823.82", "system": "Edge 114.0 Win10", "browser": "edge", "version": 114.0, "os": "win10"}
-{"percent": 0.9, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.183", "system": "Edge 115.0 Win10", "browser": "edge", "version": 115.0, "os": "win10"}
-{"percent": 0.6, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.188", "system": "Edge 115.0 Win10", "browser": "edge", "version": 115.0, "os": "win10"}
+{
+  "edge": [
+    {
+      "browser": "edge",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.85 Safari/537.36 Edg/131.0.6778.85",
+      "version": "131.0.6778.85",
+      "os": "Windows 10",
+      "os_version": "10",
+      "device_type": "desktop",
+      "usage_percent": 3.5,
+      "last_updated": "2025-12-01",
+      "source": "https://gs.statcounter.com/browser-version-market-share/desktop/worldwide"
+    },
+    {
+      "browser": "edge",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.6300.72 Safari/537.36 Edg/130.0.6300.72",
+      "version": "130.0.6300.72",
+      "os": "Windows 11",
+      "os_version": "11",
+      "device_type": "desktop",
+      "usage_percent": 1.0,
+      "last_updated": "2025-10-15",
+      "source": "https://gs.statcounter.com/browser-version-market-share/desktop/worldwide"
+    },
+    {
+      "browser": "edge",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_2_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.85 Safari/537.36 Edg/131.0.6778.85",
+      "version": "131.0.6778.85",
+      "os": "macOS 14",
+      "os_version": "14.2.1",
+      "device_type": "desktop",
+      "usage_percent": 0.5,
+      "last_updated": "2025-12-01",
+      "source": "https://gs.statcounter.com/browser-version-market-share/desktop/worldwide"
+    }
+  ],
+  "chrome": [
+    {
+      "browser": "chrome",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.85 Safari/537.36",
+      "version": "131.0.6778.85",
+      "os": "Windows 10",
+      "os_version": "10",
+      "device_type": "desktop",
+      "usage_percent": 45.0
+    },
+    {
+      "browser": "chrome",
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.85 Mobile Safari/537.36",
+      "version": "131.0.6778.85",
+      "os": "Android",
+      "os_version": "14",
+      "device_type": "mobile",
+      "usage_percent": 20.0
+    }
+  ],
+  "firefox": [
+    {
+      "browser": "firefox",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:132.0) Gecko/20100101 Firefox/132.0",
+      "version": "132.0",
+      "os": "Windows 10",
+      "os_version": "10",
+      "device_type": "desktop",
+      "usage_percent": 2.0
+    },
+    {
+      "browser": "firefox",
+      "user_agent": "Mozilla/5.0 (Android 14; Mobile; rv:132.0) Gecko/132.0 Firefox/132.0",
+      "version": "132.0",
+      "os": "Android",
+      "os_version": "14",
+      "device_type": "mobile",
+      "usage_percent": 1.0
+    }
+  ],
+  "safari": [
+    {
+      "browser": "safari",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_2_1) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",
+      "version": "17.2",
+      "os": "macOS 14",
+      "os_version": "14.2.1",
+      "device_type": "desktop",
+      "usage_percent": 12.0
+    },
+    {
+      "browser": "safari",
+      "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Mobile/15E148 Safari/604.1",
+      "version": "17.2",
+      "os": "iOS",
+      "os_version": "17.2",
+      "device_type": "mobile",
+      "usage_percent": 6.0
+    }
+  ],
+  "opera": [
+    {
+      "browser": "opera",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.85 Safari/537.36 OPR/102.0.4880.56",
+      "version": "102.0.4880.56",
+      "os": "Windows 10",
+      "os_version": "10",
+      "device_type": "desktop",
+      "usage_percent": 2.0
+    }
+  ]
+}

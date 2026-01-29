@@ -1,0 +1,18 @@
+Please make modifications to case_before according to the provided issue information:
+The version of the edge browser in browsers.json is too old. Where else is anyone using the 18.19582 Edge browser these days? Seriously, that's from like 2018 or something. 
+
+The current data format is also pretty basic - just a simple array of user agent strings. Would be nice to have some additional metadata like usage percentages, OS info, and actual version numbers so we can filter or sort them better.
+
+Suggest you update the browser version in browsers.json to something more recent (like 114+ at least) and maybe consider restructuring the data to include more useful fields. The current format makes it hard to query specific versions or understand which user agents are actually being used in the wild.
+
+Just my 2 cents but this needs updating badly.
+
+Do not modify case_before directly. Instead, create a complete copy of case_before named case_after, and apply all modifications to case_after.
+
+Generate an auto_test_generated.py file that:
+
+Programmatically verifies that all modifications made in case_after fully and correctly satisfy the provided issue requirements, and clearly determines a pass or fail result.
+
+Writes the final verification result (including pass/fail status and any relevant summary) into logs/test_run.log.
+
+Creates the logs/ directory if it does not exist.

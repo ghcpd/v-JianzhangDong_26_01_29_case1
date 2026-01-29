@@ -1,6 +1,6 @@
 @echo off
-echo Running test for case_after (with updated Edge versions)...
+echo Running auto_test_generated for case_after...
 echo.
-python test_edge_version.py
+python auto_test_generated.py
 echo.
 pause
