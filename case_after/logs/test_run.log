@@ -1,0 +1,25 @@
+========================================================================
+AUTO TEST SUMMARY (case_after)
+========================================================================
+[PASS] schema_has_browsers_key
+[PASS] edge_category_present
+[PASS] edge_android_present
+[PASS] edge_ios_present
+[PASS] edge_mac_present
+[PASS] edge_versions_modern
+[PASS] edge_android_versions_modern
+[PASS] edge_ios_versions_modern
+[PASS] edge_mac_versions_modern
+[PASS] edge_metadata_fields
+[PASS] edge_android_metadata_fields
+[PASS] edge_ios_metadata_fields
+[PASS] edge_mac_metadata_fields
+[PASS] _get_browser_list_returns_dicts
+[PASS] _get_browser_list_as_strings
+[PASS] edge_property_returns_string
+[PASS] get_random_with_filters
+[PASS] dev_channel_filter
+[PASS] mobile_variants_available
+[PASS] legacy_format_normalization
+========================================================================
+OVERALL: PASS
