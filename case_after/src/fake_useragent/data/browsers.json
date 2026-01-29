@@ -1,4 +1,71 @@
-{"percent": 1.4, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.1823.67", "system": "Edge 114.0 Win10", "browser": "edge", "version": 114.0, "os": "win10"}
-{"percent": 1.2, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.1823.82", "system": "Edge 114.0 Win10", "browser": "edge", "version": 114.0, "os": "win10"}
-{"percent": 0.9, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.183", "system": "Edge 115.0 Win10", "browser": "edge", "version": 115.0, "os": "win10"}
-{"percent": 0.6, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.188", "system": "Edge 115.0 Win10", "browser": "edge", "version": 115.0, "os": "win10"}
+{
+	"schema_version": 2,
+	"generated_at": "2026-01-29",
+	"browsers": {
+		"edge": {
+			"description": "Microsoft Edge (Chromium)",
+			"entries": [
+				{
+					"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.2210.121",
+					"version": "120.0.2210.121",
+					"os": {
+						"name": "Windows",
+						"version": "10",
+						"arch": "x64"
+					},
+					"usage_pct": 3.1
+				},
+				{
+					"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36 Edg/121.0.2277.98",
+					"version": "121.0.2277.98",
+					"os": {
+						"name": "Windows",
+						"version": "10",
+						"arch": "x64"
+					},
+					"usage_pct": 2.8
+				},
+				{
+					"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.2365.52",
+					"version": "122.0.2365.52",
+					"os": {
+						"name": "Windows",
+						"version": "11",
+						"arch": "x64"
+					},
+					"usage_pct": 2.3
+				},
+				{
+					"user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_6_4) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",
+					"version": "119.0.2151.97",
+					"os": {
+						"name": "macOS",
+						"version": "13.6.4",
+						"arch": "x64"
+					},
+					"usage_pct": 0.7
+				},
+				{
+					"user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36 Edg/118.0.2088.76",
+					"version": "118.0.2088.76",
+					"os": {
+						"name": "Linux",
+						"version": "x86_64",
+						"arch": "x64"
+					},
+					"usage_pct": 0.4
+				},
+				{
+					"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.1823.67",
+					"version": "114.0.1823.67",
+					"os": {
+						"name": "Windows",
+						"version": "10",
+						"arch": "x64"
+					},
+					"usage_pct": 0.2
+				}
+			]
+		}
+	}
+}

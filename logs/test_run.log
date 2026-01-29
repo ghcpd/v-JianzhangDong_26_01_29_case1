@@ -1,0 +1,11 @@
+Test run: 2026-01-29T06:37:51.278721+00:00
+Overall: PASS
+-
+[PASS] case_after exists - D:\projects\v-JianzhangDong_26_01_29_case1\gpt-5.2\v-JianzhangDong_26_01_29_case1\case_after
+[PASS] case_before not modified (still Edge 18.19582) - Checked D:\projects\v-JianzhangDong_26_01_29_case1\gpt-5.2\v-JianzhangDong_26_01_29_case1\case_before\src\fake_useragent\data\browsers.json
+[PASS] browsers.json uses schema v2 - schema_version=2
+[PASS] edge entries present - count=6
+[PASS] entries include metadata (os + usage_pct) - Require at least one entry with os.name and numeric usage_pct
+[PASS] all Edge versions are >= 114 - Validated via UA token and version field
+[PASS] FakeUserAgent.edge returns modern UA - Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.2365.52
+[PASS] FakeUserAgent.get_browser_entries provides metadata - type=list, count=6
