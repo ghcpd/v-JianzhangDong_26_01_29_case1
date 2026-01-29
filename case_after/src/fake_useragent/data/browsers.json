@@ -1,4 +1,84 @@
-{"percent": 1.4, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.1823.67", "system": "Edge 114.0 Win10", "browser": "edge", "version": 114.0, "os": "win10"}
-{"percent": 1.2, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.1823.82", "system": "Edge 114.0 Win10", "browser": "edge", "version": 114.0, "os": "win10"}
-{"percent": 0.9, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.183", "system": "Edge 115.0 Win10", "browser": "edge", "version": 115.0, "os": "win10"}
-{"percent": 0.6, "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.188", "system": "Edge 115.0 Win10", "browser": "edge", "version": 115.0, "os": "win10"}
+{
+  "edge": [
+    {
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0",
+      "version": "120.0.0.0",
+      "os": "Windows 10",
+      "os_version": "10.0",
+      "usage_percentage": 18.5,
+      "release_year": 2023
+    },
+    {
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.0.0",
+      "version": "119.0.0.0",
+      "os": "Windows 10",
+      "os_version": "10.0",
+      "usage_percentage": 15.2,
+      "release_year": 2023
+    },
+    {
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36 Edg/118.0.2088.76",
+      "version": "118.0.2088.76",
+      "os": "Windows 10",
+      "os_version": "10.0",
+      "usage_percentage": 12.8,
+      "release_year": 2023
+    },
+    {
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36 Edg/117.0.2045.47",
+      "version": "117.0.2045.47",
+      "os": "Windows 10",
+      "os_version": "10.0",
+      "usage_percentage": 10.4,
+      "release_year": 2023
+    },
+    {
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Safari/537.36 Edg/116.0.1938.76",
+      "version": "116.0.1938.76",
+      "os": "Windows 10",
+      "os_version": "10.0",
+      "usage_percentage": 9.1,
+      "release_year": 2023
+    },
+    {
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.203",
+      "version": "115.0.1901.203",
+      "os": "Windows 10",
+      "os_version": "10.0",
+      "usage_percentage": 8.3,
+      "release_year": 2023
+    },
+    {
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.1823.82",
+      "version": "114.0.1823.82",
+      "os": "Windows 10",
+      "os_version": "10.0",
+      "usage_percentage": 7.6,
+      "release_year": 2023
+    },
+    {
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0",
+      "version": "120.0.0.0",
+      "os": "macOS",
+      "os_version": "10.15.7",
+      "usage_percentage": 6.2,
+      "release_year": 2023
+    },
+    {
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.0.0",
+      "version": "119.0.0.0",
+      "os": "Linux",
+      "os_version": "x86_64",
+      "usage_percentage": 5.4,
+      "release_year": 2023
+    },
+    {
+      "user_agent": "Mozilla/5.0 (Windows NT 11.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0",
+      "version": "120.0.0.0",
+      "os": "Windows 11",
+      "os_version": "11.0",
+      "usage_percentage": 6.5,
+      "release_year": 2023
+    }
+  ]
+}

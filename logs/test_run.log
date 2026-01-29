@@ -1,0 +1,78 @@
+======================================================================
+AUTOMATED TEST RUN RESULTS
+Timestamp: 2026-01-29 13:42:00
+======================================================================
+
+[INFO] ======================================================================
+[INFO] STARTING AUTOMATED VALIDATION
+[INFO] ======================================================================
+[INFO] Testing case_after at: D:\projects\v-JianzhangDong_26_01_29_case1\Claude-sonnet-4.5\v-JianzhangDong_26_01_29_case1\case_after
+[INFO] 
+======================================================================
+[INFO] TEST 1: Edge Browser Version Update
+[INFO] ======================================================================
+[INFO] Edge versions found: min=114, max=120, avg=117.8
+[INFO] Total Edge entries: 10
+[SUCCESS] PASS: All Edge versions >= 114 ✓
+[INFO] 
+======================================================================
+[INFO] TEST 2: Metadata Fields Present
+[INFO] ======================================================================
+[SUCCESS] PASS: All entries have required metadata fields ✓
+[INFO]   Required fields: user_agent, version, os, os_version, usage_percentage, release_year
+[INFO] 
+======================================================================
+[INFO] TEST 3: Usage Percentage Data
+[INFO] ======================================================================
+[INFO] Total usage percentage across all entries: 100.0%
+[SUCCESS] PASS: All usage percentages are valid ✓
+[INFO] 
+======================================================================
+[INFO] TEST 4: Operating System Information
+[INFO] ======================================================================
+[INFO] OS types found: ['Windows 10', 'macOS', 'Linux', 'Windows 11']
+[INFO]   - Windows 10: 7 entries
+[INFO]   - macOS: 1 entries
+[INFO]   - Linux: 1 entries
+[INFO]   - Windows 11: 1 entries
+[SUCCESS] PASS: OS information present with variety ✓
+[INFO] 
+======================================================================
+[INFO] TEST 5: Code Compatibility with New Format
+[INFO] ======================================================================
+[INFO] Retrieved Edge UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)...
+[SUCCESS] PASS: Code returns modern Edge version (114) ✓
+[INFO] 
+======================================================================
+[INFO] TEST 6: New Filtering Methods
+[INFO] ======================================================================
+[INFO] Version-filtered UA: Mozilla/5.0 (Windows NT 11.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)...
+[INFO] OS-filtered UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)...
+[INFO] Metadata entries: 10
+[SUCCESS] PASS: All new filtering methods available and functional ✓
+[INFO] 
+======================================================================
+[INFO] TEST 7: Old Versions Removed
+[INFO] ======================================================================
+[SUCCESS] PASS: All old Edge 18.x versions removed ✓
+[INFO] 
+======================================================================
+[INFO] FINAL SUMMARY
+[INFO] ======================================================================
+[INFO] Total Tests: 7
+[INFO] Passed: 7
+[INFO] Failed: 0
+[SUCCESS] 
+✓ OVERALL RESULT: PASS
+[INFO] All modifications successfully satisfy the issue requirements.
+
+======================================================================
+FINAL SUMMARY
+======================================================================
+Total Tests: 7
+Passed: 7
+Failed: 0
+
+✓ OVERALL RESULT: PASS
+All modifications successfully satisfy the issue requirements.
+======================================================================
