@@ -1,68 +1,49 @@
-# Case After - Updated Edge Browser Version
+# Case Before - Outdated Edge Browser Version Issue
 
-## Fix Applied
-Updated Edge browser versions in browsers.json to current versions (114.0, 115.0).
+## Issue Description
+The Edge browser version in browsers.json is too old (version 18.19582 from 2018-2019).
 
 ## Project Structure
 ```
-case_after/
+case_before/
 ├── src/
 │   └── fake_useragent/
 │       ├── __init__.py           # Package initialization
-│       ├── fake.py               # FakeUserAgent class (updated to handle JSONL)
+│       ├── fake.py               # FakeUserAgent class
 │       └── data/
 │           ├── __init__.py
-│           └── browsers.json     # Browser data (UPDATED Edge versions)
-├── test_edge_version.py          # Test script to verify the fix
+│           └── browsers.json     # Browser data (OUTDATED Edge versions)
+├── test_edge_version.py          # Test script to demonstrate the issue
 ├── run_test.bat                  # Windows batch file to run test
 └── README.md
 ```
 
-## Files Changed
-1. `src/fake_useragent/data/browsers.json` - Updated data with current Edge versions
-2. `src/fake_useragent/fake.py` - Updated `_load_data()` method to parse JSONL format
+## File Changed
+- `src/fake_useragent/data/browsers.json`
 
-## New State
-- Edge versions: 114.0, 115.0 (current as of 2023)
-- Data format: Changed to structured JSON Lines format with metadata including:
-  - `percent`: Usage percentage
-  - `useragent`: User agent string
-  - `system`: System description
-  - `browser`: Browser name
-  - `version`: Browser version number
-  - `os`: Operating system
+## Current State
+- Edge version: 18.19582, 18.19577, 18.17720, 18.14383 (outdated)
+- Data format: Simple JSON array with "edge" key containing list of user agent strings
 
-## Changes Summary
-1. Updated Edge browser versions from 18.x to 114.0/115.0
-2. Changed data format from simple array to structured objects with usage statistics
-3. Added metadata fields for better categorization and analysis
-4. Updated code to handle new JSONL format
+## Problem
+No one uses Edge version 18.19582 anymore. This data needs to be updated to reflect current browser versions.
 
 ## How to Run the Test
 
 ### On Windows:
 ```cmd
-cd case_after
+cd case_before
 run_test.bat
 ```
 
 ### On macOS/Linux:
 ```bash
-cd case_after
+cd case_before
 python test_edge_version.py
 ```
 
 ### Expected Output:
-The test will show that Edge versions have been updated to 114.0 and 115.0, and now includes structured metadata.
+The test will show that Edge versions in the data are from 2018 (version 18.x), which is severely outdated.
 
-## Example Entry
-```json
-{
-  "percent": 1.4,
-  "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.1823.67",
-  "system": "Edge 114.0 Win10",
-  "browser": "edge",
-  "version": 114.0,
-  "os": "win10"
-}
-```
+## Related GitHub Issue
+Issue states: "The version of the edge browser in browsers.json is too old. Where else is anyone using the 18.19582 Edge browser these days. Suggest you update the browser version in browsers.json"
