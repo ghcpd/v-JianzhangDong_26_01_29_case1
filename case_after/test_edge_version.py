@@ -1,4 +1,4 @@
-"""Test to verify the Edge browser version has been updated."""
+"""Test to demonstrate the outdated Edge browser version issue."""
 
 import sys
 import re
@@ -12,10 +12,10 @@ from fake_useragent import FakeUserAgent
 
 def extract_edge_version(user_agent):
     """Extract Edge version from user agent string."""
-    # Handle both old Edge/ and new Edg/ formats
     match = re.search(r'Edge[/\s](\d+\.\d+)', user_agent)
     if match:
         return float(match.group(1))
+    # Try Edg/ format (newer Edge)
     match = re.search(r'Edg[/\s](\d+\.\d+)', user_agent)
     if match:
         return float(match.group(1))
@@ -36,42 +36,29 @@ def main():
     print("\nEdge versions found:")
     
     versions = []
-    for entry in edge_agents:
-        user_agent = entry.get('useragent', entry) if isinstance(entry, dict) else entry
-        version_num = entry.get('version') if isinstance(entry, dict) else None
-        
-        if version_num:
-            versions.append(version_num)
-            print(f"  - Version {version_num}: {user_agent[:80]}...")
-        else:
-            extracted = extract_edge_version(user_agent)
-            if extracted:
-                versions.append(extracted)
-                print(f"  - Version {extracted}: {user_agent[:80]}...")
+    for agent in edge_agents:
+        version = extract_edge_version(agent)
+        if version:
+            versions.append(version)
+            print(f"  - Version {version}: {agent[:80]}...")
     
     if versions:
-        print(f"\n{'✓' * 70}")
-        print(f"FIX VERIFIED:")
-        print(f"  Oldest version: {min(versions)}")
-        print(f"  Newest version: {max(versions)}")
-        print(f"  Average version: {sum(versions)/len(versions):.2f}")
-        print(f"\n  Current Edge version (2026): ~130.x")
-        print(f"  Edge version in data: {max(versions)}")
-        print(f"  Data is now reasonably current (2023 versions)")
-        print(f"{'✓' * 70}")
+        min_v = min(versions)
+        max_v = max(versions)
+        avg_v = sum(versions) / len(versions)
+        print(f"\nSummary:")
+        print(f"  Oldest version: {min_v}")
+        print(f"  Newest version: {max_v}")
+        print(f"  Average version: {avg_v:.2f}")
+
+        if min_v >= 114:
+            print(f"\nPASS: Edge versions are modern (>= 114)")
+        else:
+            print(f"\nFAIL: Found Edge version below 114")
     
     # Test random edge property
     print(f"\nRandom Edge user agent:")
     print(f"  {ua.edge}")
-    
-    # Display structured data if available
-    if edge_agents and isinstance(edge_agents[0], dict):
-        print(f"\nStructured data example:")
-        example = edge_agents[0]
-        print(f"  Browser: {example.get('browser')}")
-        print(f"  Version: {example.get('version')}")
-        print(f"  OS: {example.get('os')}")
-        print(f"  Usage: {example.get('percent')}%")
 
 
 if __name__ == '__main__':
